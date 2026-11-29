@@ -1,0 +1,8 @@
+{
+  "name": "TraceStack — Developer Observability Platform",
+  "description": "Streamlined multi-tenant developer observability platform for capturing production errors, deterministic issue grouping, stack trace inspection, and structured investigations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
